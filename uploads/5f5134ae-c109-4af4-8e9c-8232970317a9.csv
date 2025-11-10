@@ -1,0 +1,6 @@
+SKU,name,price,stock_count,is_active
+SKU-0001,Milk 1L,1.50,100,True
+SKU-0002,Bread,0.90,200,True
+SKU-0003,Toothpaste,2.75,50,True
+SKU-0004,Soap Bar,0.80,150,True
+BADSKU,,abc,notanumber,maybe

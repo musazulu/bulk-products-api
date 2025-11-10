@@ -1,0 +1,8 @@
+SKU,name,price,stock_count,is_active
+P001,Laptop Pro X,1299.99,15,TRUE
+P002,Mechanical Keyboard 3000,85.50,150,TRUE
+P003,Wireless Mouse Ultra,19.99,500,TRUE
+P004,Invalid Price Item,ABC,10,TRUE <-- This row will fail
+P005,Negative Stock Item,1.00,-5,TRUE <-- This row will fail
+P006,Monitor 32inch,349.99,25,TRUE
+P001,Updated Laptop Pro X,1199.99,20,TRUE <-- This updates the first P001 entry

@@ -1,0 +1,2 @@
+sku,name,price,stock_count,is_active
+BAD,Missing price,,100,true
